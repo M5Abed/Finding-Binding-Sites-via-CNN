@@ -1,0 +1,152 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ===== Global Base Styles ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #060a14;
+  color: #e2e8f0;
+  font-family: 'Inter', system-ui, sans-serif;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+/* ===== Scrollbar Styling ===== */
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: #0c1220; }
+::-webkit-scrollbar-thumb { background: #1e293b; border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: #334155; }
+
+/* ===== Utility Glow Classes ===== */
+.glow-cyan {
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.4);
+  border: 1px solid #334155;
+}
+.glow-green {
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.4);
+  border: 1px solid #334155;
+}
+.glow-pink {
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.4);
+  border: 1px solid #334155;
+}
+
+.text-glow-cyan {
+  text-shadow: none;
+}
+.text-glow-green {
+  text-shadow: none;
+}
+
+/* ===== Motif Glow Highlight ===== */
+.motif-highlight {
+  background: rgba(16, 185, 129, 0.15); /* Emerald 500 */
+  border: 1px solid rgba(16, 185, 129, 0.6);
+  border-radius: 4px;
+}
+
+/* ===== Step Section Styling ===== */
+.step-card {
+  background: #1e293b; /* slate-800 */
+  border: 1px solid #334155; /* slate-700 */
+  border-radius: 12px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.3);
+}
+
+/* ===== DNA Cell Grid ===== */
+.dna-cell {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  font-size: 11px;
+  font-weight: 600;
+  font-family: 'JetBrains Mono', monospace;
+  border-radius: 4px;
+  transition: all 0.15s ease;
+}
+
+.dna-cell-active {
+  background: rgba(56, 189, 248, 0.15); /* Sky 400 */
+  color: #38bdf8;
+  border: 1px solid rgba(56, 189, 248, 0.4);
+}
+
+.dna-cell-inactive {
+  background: rgba(15, 23, 42, 0.4); /* Slate 900 */
+  color: #64748b; /* Slate 500 */
+  border: 1px solid transparent;
+}
+
+.dna-cell-hover {
+  background: rgba(56, 189, 248, 0.25) !important;
+  color: #38bdf8 !important;
+  border: 1px solid rgba(56, 189, 248, 0.6) !important;
+}
+
+/* ===== Filter Overlay ===== */
+.filter-overlay {
+  position: absolute;
+  top: 0;
+  height: 100%;
+  background: rgba(139, 92, 246, 0.15); /* Violet 500 */
+  border: 1.5px solid rgba(139, 92, 246, 0.5);
+  border-radius: 4px;
+  pointer-events: none;
+}
+
+/* ===== Neural Network Node ===== */
+.nn-node {
+  /* Removed entirely to let inline Framer Motion props define it natively, avoiding collision */
+}
+
+.nn-node-active {
+  /* Removed glow */
+}
+
+/* ===== Tooltip ===== */
+.saliency-tooltip {
+  position: absolute;
+  background: #1e293b;
+  color: #e2e8f0;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: 12px;
+  max-width: 220px;
+  border: 1px solid rgba(0, 240, 255, 0.3);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+  z-index: 50;
+  pointer-events: none;
+  white-space: nowrap;
+}
+
+/* ===== Step Badge ===== */
+.step-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  background: rgba(56, 189, 248, 0.1); /* Sky 400 */
+  border: 1px solid rgba(56, 189, 248, 0.2);
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 600;
+  color: #38bdf8;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* ===== Background Grid ===== */
+.bg-grid {
+  background-image:
+    linear-gradient(rgba(30, 41, 59, 0.3) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(30, 41, 59, 0.3) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
