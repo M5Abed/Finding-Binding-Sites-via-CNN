@@ -44,14 +44,6 @@ It is recommended to run this project via Vite to enable Fast Refresh and full d
 
 4. **Open in browser**: Local server runs securely at `http://localhost:5173`. Select the customizable DNA array to generate structural probability insights.
 
-## 🌐 Deploying to GitHub Pages
-
-This project is fully configured to deploy seamlessly out-of-the-box to GitHub Pages! Because this is a static client-side React app built with Vite, hosting it is 100% free.
-
-1. Commit and push the repository to your GitHub account.
-2. In your GitHub repository, go to **Settings** -> **Pages**.
-3. Under **Build and deployment**, set the **Source** to **GitHub Actions**.
-4. GitHub will automatically detect the Vite config and deploy your site on the web for free! The `vite.config.js` is already pre-configured with a relative base path (`base: './'`) to elegantly handle GitHub subdirectory routing.
 
 ## 🔬 Mathematical Approach
 The project opts for real architectural mathematical implementations rather than "faked" hardcoded animations. Everything from dot products computed inside the Conv1D layer, to thresholding using Sigmoid functions, respects generic deterministic equations aligned intrinsically to the motif sizes.
